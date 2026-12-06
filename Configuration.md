@@ -20,4 +20,5 @@ Each mod has its own settings in `config.json` in its folder.
 - `"levels": {}` - the mod's levels. See [add](Command-Add).
 - `"soundbanks": {}` - the mod's sound banks, each with its `.bnk` file relative to the mod's folder. See [add](Command-Add).
 - `"resolve": {}` - see [resolve](Command-Resolve).
-- `"ignored_dirs": []` - folders in the mod that [watch](Command-Watch), [resolve](Command-Resolve) and `build --source` skip.
+- `"ignored_dirs": []` - folders in the mod that [build](Command-Build), [watch](Command-Watch) and [resolve](Command-Resolve) skip.
+- `"root_packages"` - the packages the compiler builds, along with what they use, like `["resource_packages/my_mod/my_mod"]`. `false` builds every package, including the SDK's core packages. Without it, the roots are the mod's own `.package` files. vmb writes them to `bundle_stripping.sjson` when it builds, so a `bundle_stripping.sjson` in the mod is ignored.
