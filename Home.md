@@ -5,6 +5,8 @@ A Windows CLI program created to ease the ever-growing pain of creating, buildin
 
 `vmb help <command>` prints a command's page.
 
+A command that takes mod names checks all of them first. If a name has no mod folder, the command stops before it does anything.
+
 ### Commands
 
 - [config](Command-Config) - view and change configuration in .vmbrc
@@ -15,11 +17,11 @@ A Windows CLI program created to ease the ever-growing pain of creating, buildin
 - [build](Command-Build) - build all or specified mods
 - [watch](Command-Watch) - automatically build all or specified mods on changes
 - [info](Command-Info) - show information about all or some mods
-- [resolve](Command-Resolve) - list the game's files a mod uses
 - [add](Command-Add) - add a level or a sound bank to a mod
 - [update](Command-Update) - export a mod's sound banks again
 - [remove](Command-Remove) - remove a level or a sound bank from a mod
-- [sync](Command-Sync) - set up a mod's levels in the Modding Tools Content again
+- [generate](Command-Generate) - write the files vmb keeps in a mod, and set up its levels in the Modding Tools Content
+- [link](Command-Link) - make a mod's links in the Modding Tools Content again
 - [self-update](Command-Self-update) - update vmb to the newest release
 
 ### Parameters
