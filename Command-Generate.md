@@ -1,4 +1,4 @@
-List the game's files used by all or specified mods, and set up their levels.
+Generate dependency and level files for all or specified mods.
 
     vmb generate [<mod_name1> <mod_name2>...] [--externalize] [--no-externalize]
 
