@@ -1,18 +1,18 @@
-Generate dependency and level files for all or specified mods.
+Write the files vmb keeps in all or specified mods, and set up their levels in the Modding Tools Content.
 
     vmb generate [<mod_name1> <mod_name2>...] [--externalize] [--no-externalize]
 
 ### Description
 
-Find the game's files the mod uses and list them in `sources.txt`, so that [build](Command-Build) compiles them along with the mod. For a mod with levels, also write the files that load the levels in the game, and set the levels up in the Modding Tools Content so they can be opened in the level editor and run from Toolcenter. If no mod name is specified, files will be generated for all mods.
+Generate the files vmb keeps in the mod and, for a mod with levels, in the Modding Tools Content. If no mod name is specified, files will be generated for all mods.
 
-Files written in the mod's folder:
+In the mod's folder:
 
-- `sources.txt` - the game's files the mod uses.
+- `sources.txt` - the game's files the mod uses. [build](Command-Build) compiles them along with the mod.
 - `scripts/mods/<mod_name>/levels.lua` - adds the mod's levels to Custom Missions Support.
 - `resource_packages/<mod_name>/levels.package` - the mod's levels and the resources used in them.
 
-Files written in the Modding Tools Content:
+In the Modding Tools Content, so the levels can be opened in the level editor and run from Toolcenter:
 
 - `resource_packages/levels/<mod_name>/<level_name>.package` - the level's package.
 - `scripts/settings/terror_events/terror_events_<level_name>.lua` - the level's terror events.
