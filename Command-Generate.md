@@ -4,7 +4,7 @@ Generate the files needed to build all or specified mods and to run their levels
 
 ### Description
 
-Generate the files that tell [build](Command-Build) which of the game's assets to bundle with the mod, and the files that make the mod's levels load in the game, the level editor and Toolcenter. If no mod name is specified, files will be generated for all mods.
+Generate the files below from the mod's `config.json` and the mod's own files. If no mod name is specified, files will be generated for all mods.
 
 Files written in the mod's folder:
 
