@@ -26,7 +26,9 @@ The level is created in `levels/<mod_name>/<level_name>` with these files:
 - `mission_templates.lua` - the level's own mission templates, for its missions to use.
 - `terror_events.lua` - the level's terror events.
 - `conflict_settings.lua` - the level's entries in the game's conflict tables, such as its own conflict directors, hordes and patrol formations.
+- `game_tables.lua` - the level's entries in the game's other tables, such as its own area damage templates.
 - `dialogue.lua` - the level's dialogue files.
+- `achievements.lua` - the level's challenges in Okri's Challenges.
 
 To run the level from Toolcenter, add `-auto-host-level <level_name> -disable-tutorial-at-start` to run parameters, then Compile and Run.
 
@@ -58,6 +60,8 @@ Toolcenter runs the game without mods, so your mod's scripts don't run there. If
 Make the bank in Wwise 2018.1, the version the game uses. Leave the `.bnk` file in the folder Wwise generated it in, because vmb also needs the files Wwise wrote next to it.
 
 The bank's files are written to `wwise/<mod_name>` in the mod.
+
+A bank can also be listed under `soundbanks` in the mod's `config.json` without a file, like `"my_bank": {}`. Its files must then already be in `wwise/<mod_name>`. [update](Command-Update) skips such a bank.
 
 The game loads the bank:
 

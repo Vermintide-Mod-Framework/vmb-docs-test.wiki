@@ -17,10 +17,10 @@ The program reads configuration file .vmbrc every time it starts. Some of these 
 Each mod has its own settings in `config.json` in its folder.
 
 - `"levels": {}` - the mod's levels. See [add](Command-Add).
-- `"soundbanks": {}` - the mod's sound banks, each with its `.bnk` file relative to the mod's folder. See [add](Command-Add).
+- `"soundbanks": {}` - the mod's sound banks, each with the `.bnk` file vmb exported it from, relative to the mod's folder. See [add](Command-Add).
 - `"dependencies": {}` - the game files the mod uses. See [generate](Command-Generate).
   - `"bundle": false` - set to `true` to write `sources.txt`, so the game files the mod uses are bundled with it.
-  - `"externalize": false` - set to `true` to leave the game's loaded resources out of the levels package. It needs `bundle`.
+  - `"externalize": true` - leaves the game's loaded resources out of the levels package. Set it to `false` to bundle them too.
   - `"include": []` - extra entries for `sources.txt`.
   - `"include_with_levels": []` - extra entries for the levels package.
   - `"exclude": []` - entries to keep out of `sources.txt`, along with what they use.
