@@ -79,9 +79,11 @@ Link a folder to work on the mod's units, materials and other files in Toolcente
 
 `<folder>` - a folder at the top of the Content, like `units` or `materials`. It can't be `levels` or `wwise`, since vmb already links those for levels and sound banks.
 
-vmb makes a link `<folder>/<mod_name>` in the Content that leads to the same folder in the mod. It makes that folder in the mod if it isn't there, and adds `<folder>` to `links` in the mod's `config.json`.
+The folder is created in `<folder>/<mod_name>` in the mod, and linked into the Content at the same path.
 
-While working on the folder's files, keep [watch](Command-Watch) running, so Toolcenter compiles what you save.
+If the folder's files use the game's assets, turn on `bundle` in the `dependencies` section of the mod's `config.json`. See [generate](Command-Generate).
+
+While working on the folder's files, keep [watch](Command-Watch) running. It builds the mod on every change and makes Toolcenter compile the files when you save them.
 
 ### Notes
 
