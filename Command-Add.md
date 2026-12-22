@@ -1,7 +1,8 @@
-Add a level or a sound bank to a mod.
+Add a level, a sound bank or a linked folder to a mod.
 
     vmb add level <mod_name> <level_name>
     vmb add soundbank <mod_name> <file_path>
+    vmb add link <mod_name> <folder>
 
 ### Description
 
@@ -9,7 +10,9 @@ Add a level or a sound bank to a mod.
 
 `vmb add soundbank` adds a sound bank made in Wwise to the mod.
 
-Both need the Modding Tools Content to be installed.
+`vmb add link` links one of the mod's folders into the Content, so you can work on its files with Toolcenter's tools.
+
+All of them need the Modding Tools Content to be installed.
 
 Other types of assets (models, textures, materials, units, etc.) can be added through the Modding Tools directly.
 
@@ -69,6 +72,16 @@ The game loads the bank:
 - In a mod with levels, when one of the mod's levels starts, if the levels play the bank's sounds. For a bank that only the mod's scripts play, see [generate](Command-Generate).
 
 Adding a bank that's already in the mod replaces it. After changing banks in Wwise, update them with [update](Command-Update).
+
+### Links
+
+Link a folder to work on the mod's units, materials and other files in Toolcenter. If you're building levels, use the `levels/<mod_name>` folder instead of adding extra links.
+
+`<folder>` - a folder at the top of the Content, like `units` or `materials`. It can't be `levels` or `wwise`, since vmb already links those for levels and sound banks.
+
+vmb makes a link `<folder>/<mod_name>` in the Content that leads to the same folder in the mod. It makes that folder in the mod if it isn't there, and adds `<folder>` to `links` in the mod's `config.json`.
+
+While working on the folder's files, keep [watch](Command-Watch) running, so Toolcenter compiles what you save.
 
 ### Notes
 
